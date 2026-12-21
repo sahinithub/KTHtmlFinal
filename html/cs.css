@@ -1,0 +1,111 @@
+body{
+    width: 97vw;
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.up{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(2, 63, 143);
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-family: "Belanosima", sans-serif;
+    font-weight: 600;
+    gap: 50px;
+    margin: 10px;
+}
+
+.BlackBlock{
+    width: 100%;
+    height: 400px;
+    background-color: black;
+    position: absolute;
+    border-radius: 10px;
+}
+
+.Data{
+    color: white;
+    position: absolute;
+    top: 220px;
+    left: 50px;
+    font-size: 20px;
+    font-family: "Belanosima", sans-serif;
+    font-weight: 300;
+}
+
+.MainText{
+    color: white;
+    position: absolute;
+    top: 250px;
+    left: 50px;
+
+    font-size: 50px;
+    font-family: "Belanosima", sans-serif;
+    font-weight: 600;
+}
+
+.button{
+    width: 200px;
+    height: 40px;
+    border: 2px solid white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    position: absolute;
+    top: 315px;
+    left: 50px;
+
+    font-size: 15px;
+    font-family: "Belanosima", sans-serif;
+    font-weight: 400;
+    transition: 0.2s;
+}
+
+.button:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.imag{
+    width: 101%;
+    height: 400px;
+    background-image: url("КотВСапогах.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.6;
+    border: 10px;
+}
+
+.MainDis{
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+    padding: 0px 20px;
+}
+
+.Tit{
+    font-size: 30px;
+    font-family: "Belanosima", sans-serif;
+    font-weight: 700;
+}
+
+.dis{
+    width: 400px;
+    font-size: 15px;
+    font-family: "Belanosima", sans-serif;
+    font-weight: 300;
+}
