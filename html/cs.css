@@ -7,7 +7,7 @@ body{
 }
 
 .up{
-    width: 100%;
+    width: 99%;
     height: 40px;
     background-color: rgb(2, 63, 143);
     border-radius: 10px;
@@ -23,12 +23,16 @@ body{
     margin: 10px;
 }
 
+.text:hover{
+    cursor: pointer;
+    color: rgb(150, 196, 255);
+}
+
 .BlackBlock{
-    width: 100%;
+    width: 99%;
     height: 400px;
     background-color: black;
     position: absolute;
-    border-radius: 10px;
 }
 
 .Data{
@@ -90,11 +94,15 @@ body{
 }
 
 .MainDis{
+    width: 100%;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
     gap: 20px;
     padding: 0px 20px;
+    color: rgb(2, 63, 143);
 }
 
 .Tit{
@@ -107,5 +115,131 @@ body{
     width: 400px;
     font-size: 15px;
     font-family: "Belanosima", sans-serif;
-    font-weight: 300;
+    font-weight: 400;
+
+    text-align: center;
+}
+
+.Movies{
+    width: 100%;
+    height: 200px;
+}
+
+.TextMovie{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: "Belanosima", sans-serif;
+    font-weight: 700;
+
+    padding: 20px;
+    color: rgb(2, 63, 143);
+}
+
+.Movie{
+    width: 100%;
+    height: 300px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    gap: 20px;
+    padding: 20px;
+}
+
+.post1{
+    width: 200px;
+    height: 300px;
+    background-image: url("Пост1.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+.BlackB{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    border-radius: 10px;
+    opacity: 0;
+
+    transition: 0.2s;
+}
+
+.TextPost{
+    position: absolute;
+
+    transform: translate(40px, -20px);
+
+    color: rgb(2, 63, 143);
+    font-size: 15px;
+    font-family: "Belanosima", sans-serif;
+    font-weight: 700;
+    opacity: 1;
+}
+
+.post2{
+    width: 200px;
+    height: 300px;
+    background-image: url("Пост2.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+.post3{
+    width: 200px;
+    height: 300px;
+    background-image: url("Пост3.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+.post4{
+    width: 200px;
+    height: 300px;
+    background-image: url("Пост4.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+.BlackB:hover{
+    opacity: 0.5;
+}
+
+.post1:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.post2:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.post3:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.post4:hover{
+    transform: scale(1.05);
+    cursor: pointer;
 }
